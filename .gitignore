@@ -26,3 +26,6 @@ dist-ssr
 # Python bytecode (UI/UX Pro Max skill scripts)
 __pycache__/
 *.py[cod]
+
+# Local Claude Code settings (holds API keys - never commit)
+.claude/settings.local.json
